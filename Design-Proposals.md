@@ -5,3 +5,8 @@ Nathan DeStafeno's Design Proposals
 [Tablet](https://imgur.com/kB12gH9)
 
 [Phone](https://imgur.com/aWIsTRr)
+
+Larry Justin Eckert's Design Proposals:
+
+(https://oregonstateuniversity-my.sharepoint.com/:b:/g/personal/eckertl_oregonstate_edu/ESiBwyJBsQxHhghE73ARheQBB9EkKDSrTblwvLWq0zrVmw?e=a04fV6)
+
