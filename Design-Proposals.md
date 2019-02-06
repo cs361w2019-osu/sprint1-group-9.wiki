@@ -8,5 +8,5 @@ Nathan DeStafeno's Design Proposals
 
 Larry Justin Eckert's Design Proposals:
 
-(https://oregonstateuniversity-my.sharepoint.com/:b:/g/personal/eckertl_oregonstate_edu/ESiBwyJBsQxHhghE73ARheQBB9EkKDSrTblwvLWq0zrVmw?e=a04fV6)
+[Designs] (https://oregonstateuniversity-my.sharepoint.com/:b:/g/personal/eckertl_oregonstate_edu/ESiBwyJBsQxHhghE73ARheQBB9EkKDSrTblwvLWq0zrVmw?e=a04fV6)
 
