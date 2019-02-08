@@ -14,3 +14,7 @@ Mitch's design proposals:
 
 [All three here](https://imgur.com/a/32P2FBO)
 
+Rajat's design proposals:
+
+[All three here](https://imgur.com/a/zCvv2pH)
+
