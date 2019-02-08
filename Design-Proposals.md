@@ -1,12 +1,12 @@
 Nathan DeStafeno's Design Proposals
 
-[Firefox](https://imgur.com/y9M5SQ5)
+[Firefox](https://imgur.com/y9M5SQ5) **Voted for the finals**
 
-[Tablet](https://imgur.com/kB12gH9)
+[Tablet](https://imgur.com/kB12gH9) **Voted for the finals**
 
-[Phone](https://imgur.com/aWIsTRr)
+[Phone](https://imgur.com/aWIsTRr) 
 
 Larry Justin Eckert's Design Proposals:
 
-[Designs](https://oregonstateuniversity-my.sharepoint.com/:b:/g/personal/eckertl_oregonstate_edu/ESiBwyJBsQxHhghE73ARheQBB9EkKDSrTblwvLWq0zrVmw?e=a04fV6)
+[Designs](https://oregonstateuniversity-my.sharepoint.com/:b:/g/personal/eckertl_oregonstate_edu/ESiBwyJBsQxHhghE73ARheQBB9EkKDSrTblwvLWq0zrVmw?e=a04fV6) **Third design voted for finals**
 
