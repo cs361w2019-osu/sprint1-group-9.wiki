@@ -1,4 +1,4 @@
-[Refactored Class Diagram](https://imgur.com/zev5BTo.png)
+[Refactored Class Diagram](https://i.imgur.com/I99R5oI.png)
 
 [Unfactored Class Diagram](https://imgur.com/b3fYUEi.png)
 
