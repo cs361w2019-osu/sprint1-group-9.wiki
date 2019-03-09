@@ -1,7 +1,7 @@
-![Refactored Class Diagram](https://imgur.com/zev5BTo)
+[Refactored Class Diagram](https://imgur.com/zev5BTo)
 
-![Unfactored Class Diagram](https://imgur.com/b3fYUEi)
+[Unfactored Class Diagram](https://imgur.com/b3fYUEi)
 
-![Sequence Diagram](https://imgur.com/2Zk5AIt)
+[Sequence Diagram](https://imgur.com/2Zk5AIt)
 
-![State Diagram](https://imgur.com/PVKEf1F)
+[State Diagram](https://imgur.com/PVKEf1F)
